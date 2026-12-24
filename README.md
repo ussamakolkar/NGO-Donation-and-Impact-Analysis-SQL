@@ -15,7 +15,7 @@ SQL analysis of GoodThought NGO's PostgreSQL database, covering assignments, don
 | **Formatting output** | `ROUND` to two decimal places, and column aliases to match the required output |
 | **Reading a data model** | Working out the joins from the ERD and the foreign keys |
 
-**Tools:** PostgreSQL, DataCamp DataLab
+**Tools:** PostgreSQL
 
 ## Contents
 
