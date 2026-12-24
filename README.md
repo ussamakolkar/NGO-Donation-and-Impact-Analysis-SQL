@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" alt="GoodThought Analysis banner" width="600">
+</p>
+
 # GoodThought NGO: Donation and Impact Analysis
 
 SQL analysis of GoodThought NGO's PostgreSQL database, covering assignments, donations and donors from 2010 to 2023. The aim is to see where the money goes and which projects have the most impact.
