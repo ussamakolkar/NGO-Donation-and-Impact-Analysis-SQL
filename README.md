@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="GoodThought Analysis banner" width="600">
+  <img src="banner_image.png" alt="GoodThought Analysis banner" width="600">
 </p>
 
 # GoodThought NGO: Donation and Impact Analysis
